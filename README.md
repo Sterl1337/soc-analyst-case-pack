@@ -55,7 +55,3 @@ soc-analyst-case-pack/
 - Keep simulated content clearly labeled.
 - Prefer short, evidence-based writing over long narrative summaries.
 - Use the same structure repeatedly so reviewers can see consistency.
-
-## Notes
-
-The original supporting materials remain in the repository under parallel folders such as `cases/`, `cheat-sheets/`, and `rubric/`. The canonical recruiter-facing paths are the ones listed above.
