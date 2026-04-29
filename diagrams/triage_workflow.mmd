@@ -1,0 +1,10 @@
+flowchart TD
+    A[Alert received] --> B[Collect key context]
+    B --> C[Review evidence]
+    C --> D[Apply severity rubric]
+    D --> E{Benign or suspicious?}
+    E -->|Benign| F[Close with notes]
+    E -->|Suspicious| G[Run investigation playbook]
+    G --> H{Escalate?}
+    H -->|Yes| I[Incident response]
+    H -->|No| J[Document and monitor]
